@@ -4,8 +4,10 @@
 const API_URL = "https://7oos9wyhn3.execute-api.us-east-1.amazonaws.com";
 const COGNITO_DOMAIN = "https://us-east-10f0ipxrdp.auth.us-east-1.amazoncognito.com";
 const COGNITO_CLIENT_ID = "4ar8meneasuuqsq0n6oljb6obp";
-const COGNITO_REDIRECT_URI = `${window.location.origin}/`;
-const COGNITO_LOGOUT_URI = `${window.location.origin}/`;
+const BASE_PATH = "/aws-serverless-notes-app/";
+
+const COGNITO_REDIRECT_URI = `${window.location.origin}${BASE_PATH}`;
+const COGNITO_LOGOUT_URI = `${window.location.origin}${BASE_PATH}`;
 const COGNITO_SCOPES = "openid email profile";
 const TOKEN_KEY = "noteflow_cognito_tokens";
 const VERIFIER_KEY = "noteflow_pkce_verifier";
