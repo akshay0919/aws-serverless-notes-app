@@ -162,4 +162,4 @@ During this project I gained hands-on experience with:
 - Integrating frontend and backend services
 - Debugging cloud applications using CloudWatch
 
-Please consider giving it a ⭐ on GitHub.
+
